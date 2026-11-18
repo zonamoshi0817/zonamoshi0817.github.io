@@ -1,0 +1,26 @@
+:root{--bg:#f6f4ef;--card:#ffffff;--ink:#1d2233;--muted:#5d6478;--line:#e2ded4;--accent:#d93a2e;--navy:#172036;
+  --f-display:"Dela Gothic One","Hiragino Sans",sans-serif;--f-body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#172036;--ink:#ece8df;--muted:#9aa3b9;--line:#2b3757;--accent:#ef6f63;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.8}
+.wrap{max-width:720px;margin:0 auto;padding:40px max(20px,env(safe-area-inset-left)) 64px max(20px,env(safe-area-inset-right))}
+header.site{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:32px;font-size:.9rem;color:var(--muted)}
+header.site a{color:inherit;text-decoration:none}
+h1{font-family:var(--f-display);font-weight:400;font-size:clamp(1.7rem,6vw,2.3rem);line-height:1.3;margin:0 0 8px;text-wrap:balance}
+h2{font-size:1.15rem;margin:40px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:20px 0 4px}
+p,li{color:var(--ink)}
+.lead{color:var(--muted);margin:0 0 24px}
+a{color:var(--accent)}
+.app{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;text-decoration:none;color:inherit}
+.app img{width:72px;height:72px;border-radius:16px;flex:none}
+.app b{display:block;font-size:1.1rem}
+.app span{color:var(--muted);font-size:.9rem;line-height:1.5}
+.hero{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.hero img{width:88px;height:88px;border-radius:20px;flex:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.links a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;text-decoration:none;color:var(--ink);background:var(--card);font-size:.9rem}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+footer{margin-top:56px;color:var(--muted);font-size:.8rem}
+ol,ul{padding-left:1.3em}
